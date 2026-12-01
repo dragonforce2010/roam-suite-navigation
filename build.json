@@ -1,0 +1,21 @@
+{
+  "name": "Roam Suite: navigation",
+  "version": "0.1.0",
+  "main": "extension.js",
+  "sourceCommit": "ca4cf7d8870a91d786026c009efaa778cc8586d3",
+  "dirty": false,
+  "sha256": "20c4344af8f0be4a2996e16584df13d81ab0c8915c6b143759eb23cdb994f99b",
+  "bytes": 69909,
+  "inputs": [
+    "packages/core/src/index.ts",
+    "packages/core/src/roam.ts",
+    "packages/navigation/src/calendar.ts",
+    "packages/navigation/src/dom.ts",
+    "packages/navigation/src/index.ts",
+    "packages/navigation/src/model.ts",
+    "packages/navigation/src/styles.ts",
+    "packages/navigation/src/tabs.ts",
+    "packages/navigation/src/targets.ts",
+    "packages/navigation/src/threading.ts"
+  ]
+}
